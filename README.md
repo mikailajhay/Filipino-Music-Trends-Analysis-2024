@@ -53,7 +53,7 @@
 - **Cultural Impact**: Social media virality, cross-platform engagement
 - **Trend Identification**: Seasonal patterns, viral moments, sustained success
 
-## 📊 Key Metrics Analyzed
+## Key Metrics Analyzed
 
 | Artist/Song | Performance | Cultural Impact |
 |-------------|-------------|-----------------|
@@ -64,7 +64,7 @@
 
 ---
 
-## 🌟 Cultural Significance
+## Cultural Significance
 
 This analysis captured a **pivotal moment** in Filipino music history - the transition from international dominance to local cultural assertion through digital streaming platforms. The work serves as primary source documentation of:
 
@@ -75,8 +75,8 @@ This analysis captured a **pivotal moment** in Filipino music history - the tran
 
 ---
 
-## 🔗 Links & References
+## Links & References
 
-- **📰 Published Article**: [Rappler - DECODED: What songs and artists did Filipinos listen to in 2024?](https://www.rappler.com/entertainment/music/decoded-artists-songs-filipinos-listen-2024/)
-- **🏢 The Nerve**: [Data Forensics Company](https://www.thenerve.co/)
-- **📊 Data Source**: [Kworb.net - Spotify Philippines Charts](https://kworb.net/spotify/country/ph.html)
+- **Published Article**: [Rappler - DECODED: What songs and artists did Filipinos listen to in 2024?](https://www.rappler.com/entertainment/music/decoded-artists-songs-filipinos-listen-2024/)
+- **The Nerve**: [Data Forensics Company](https://www.thenerve.co/)
+- **Data Source**: [Kworb.net - Spotify Philippines Charts](https://kworb.net/spotify/country/ph.html)
